@@ -61,3 +61,5 @@ win category class 8: 45% => 36,000,000 units
 win category class 9: => 7,200,000 units
 
 That adds up to 100,000,000 units if you add all the win category classes together
+
+Detailed description in german at [Wikipedia](https://de.wikipedia.org/wiki/Lotto)
